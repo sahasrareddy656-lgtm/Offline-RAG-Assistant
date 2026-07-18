@@ -81,8 +81,8 @@ FFmpeg installed and on your PATH (required by faster-whisper)
 
 Installation
 
-bashgit clone https://github.com/<sahasrareddy656-lgtm>/gpt-offline-mode.git
-cd gpt-offline-mode
+git clone https://github.com/sahasrareddy656-lgtm/Offline-RAG-Assistant.git
+cd Offline-RAG-Assistant
 python -m venv venv
 venv\Scripts\activate        # Windows
 # source venv/bin/activate   # macOS/Linux
