@@ -125,3 +125,5 @@ This project was built for academic purposes as part of an NLP course assignment
 
 Madupu Sahasra
 B.Tech CSE (Data Science), JB Institute of Engineering and Technology (JBIET)
+LinkedIn{https://www.linkedin.com/in/sahasra-madupu-4a864936b?utm_source=share_via&utm_content=profile&utm_medium=member_android}
+Github{https://github.com/sahasrareddy656-lgtm}
